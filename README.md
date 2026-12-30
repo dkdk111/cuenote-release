@@ -1,6 +1,9 @@
 <div align="center">
 
-# Cuenote
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img src="images/logo-light.svg" alt="Cuenote" width="320">
+</picture>
 
 ### 유튜브를 장면으로 읽는 노트
 
