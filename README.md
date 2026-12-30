@@ -11,7 +11,7 @@
 ![윈도우와 맥](https://img.shields.io/badge/%EC%9C%88%EB%8F%84%EC%9A%B0%20%C2%B7%20%EB%A7%A5-Python%203.10%2B-52525b)
 ![Claude와 Codex](https://img.shields.io/badge/AI-Claude%20%C2%B7%20Codex-52525b)
 
-## [Cuenote 내려받기](https://github.com/dkdk111/cuenote-release/releases/latest/download/Cuenote.zip)
+[![Cuenote 내려받기](https://img.shields.io/badge/Cuenote-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-E8501A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dkdk111/cuenote-release/releases/latest/download/Cuenote.zip)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 ## 무엇을 해 주나요
 
-| | |
+| 기능 | 하는 일 |
 |---|---|
 | **구간과 정리** | 영상을 주제별 구간으로 나누고 한 장짜리 정리를 만들어요 |
 | **핵심 문장** | 중요한 문장에 형광펜을 치고 시간축에 표시해요 |
