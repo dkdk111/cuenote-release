@@ -29,7 +29,8 @@
 | **장면 이동** | 구간, 문장, 시각을 누르면 그 장면부터 재생해요 |
 | **영상에게 묻기** | 궁금한 것을 물으면 근거 장면과 함께 답해요 |
 | **메모와 보관함** | 내 생각을 남기고, HTML 문서와 md 노트로 저장해요 |
-| **사이드 패널** | 유튜브를 보면서 옆에서 같이 봐요(크롬 계열 확장) |
+| **한국어 자막** | 외국 영상에 한국어 자막을 만들어 영상 위에 띄워요. 누를 때만 AI를 써요 |
+| **Cuenote 유튜브 자막·정리** | 유튜브를 보면서 옆에서 정리를 보고 한국어 자막을 띄워요(크롬 계열 확장) |
 
 ## 영상에게 물어보기
 
@@ -39,7 +40,7 @@
 
 <table>
 <tr>
-<td width="32%" valign="top"><img src="images/panel.jpg" alt="유튜브 옆에 띄우는 사이드 패널"><br><sub>사이드 패널</sub></td>
+<td width="32%" valign="top"><img src="images/panel.jpg" alt="유튜브 옆에 띄우는 Cuenote 유튜브 자막·정리"><br><sub>Cuenote 유튜브 자막·정리</sub></td>
 <td width="68%" valign="top"><img src="images/settings.jpg" alt="설정 화면"><br><sub>설정: 쓸 AI, 품질, 업데이트 방식</sub></td>
 </tr>
 </table>
